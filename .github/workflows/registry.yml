@@ -54,12 +54,30 @@ jobs:
           if-no-files-found: error
           retention-days: 14
 
-  purge-cdn:
+  sync-index:
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     needs: verify
     runs-on: ubuntu-latest
+    concurrency:
+      group: edgeone-plugin-index
+      cancel-in-progress: false
     steps:
-      - name: Purge jsDelivr cache for plugin index
-        run: |
-          curl -fsSL "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/dist/plugins.json" \
-            || echo "::warning::jsDelivr cache purge failed; CDN will refresh on its normal TTL"
+      - name: Checkout metadata
+        uses: actions/checkout@v7
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v6
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: pnpm
+
+      - name: Install pnpm dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Publish compact index to EdgeOne KV
+        env:
+          REGISTRY_TOKEN: ${{ secrets.REGISTRY_TOKEN }}
+        run: pnpm run sync:index
