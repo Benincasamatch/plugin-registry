@@ -1,8 +1,9 @@
 # Orahako plugin registry
 
 Curated metadata and public distribution bytes for the official Orahako plugin
-marketplace. Clients read this repository through jsDelivr CDN with automatic
-fallback to GitHub Raw; no EdgeOne function or website snapshot is involved.
+marketplace. Clients read a compact index from the Orahako EdgeOne API with
+automatic fallback to GitHub Raw. Every merge to `main` synchronizes the index
+to EdgeOne KV; ZIP bytes remain in this repository.
 
 Plugin source and build automation live in
 [`Youwenqwq/orahako-official-plugins`](https://github.com/Youwenqwq/orahako-official-plugins).
@@ -21,6 +22,7 @@ bundles.json                         Curated school bundles
 dist/plugins.json                    Generated schema-v1 public index
 dist/plugins/<id>/<version>.zip      Exact installable bytes
 scripts/generate.mjs                 Regenerate dist/plugins.json offline
+scripts/sync-index.mjs               Publish a compact index to EdgeOne KV
 scripts/ingest.mjs                   Ingest a built ZIP and update metadata/index
 scripts/validate-artifacts.mjs       Validate every committed ZIP offline
 ```
@@ -28,12 +30,15 @@ scripts/validate-artifacts.mjs       Validate every committed ZIP offline
 Public URLs are:
 
 ```text
-index: https://raw.githubusercontent.com/Youwenqwq/orahako-plugin-registry/main/dist/plugins.json
-ZIP:   https://raw.githubusercontent.com/Youwenqwq/orahako-plugin-registry/main/dist/plugins/<id>/<version>.zip
+index:  https://orahako.welain.com/api/plugins
+mirror: https://raw.githubusercontent.com/Youwenqwq/orahako-plugin-registry/main/dist/plugins.json
+ZIP:    https://raw.githubusercontent.com/Youwenqwq/orahako-plugin-registry/main/dist/plugins/<id>/<version>.zip
 ```
 
-`zipUrl` is an absolute URL generated from the plugin ID and version. Index and
-ZIPs deliberately share one repository and branch. GitHub Raw permits browser
+`zipUrl` is an absolute URL generated from the plugin ID and version. The API
+serves the schema-v1 index from EdgeOne KV with `Cache-Control: no-store`; the
+GitHub Raw mirror remains available for fallback. ZIPs deliberately stay in
+this repository and retain immutable URLs. GitHub Raw permits browser
 cross-origin reads; GitHub Release asset downloads are not used because their
 redirect target does not provide the CORS contract required by the Web PWA and
 Capacitor WebView.
@@ -102,8 +107,9 @@ entry/style/icon presence, API version, plugin identity, size, and hash.
    matching tag `<plugin-id>@<version>`.
 2. `release-plugin.yml` tests, packs, publishes a GitHub Release, and dispatches
    `ingest-plugin.yml` here to open a reviewed Pull Request automatically.
-3. Review and merge the PR into `main`. `registry.yml` automatically purges the
-   jsDelivr cache for `dist/plugins.json` after merge.
+3. Review and merge the PR into `main`. After validation, `registry.yml`
+   publishes the compact index to EdgeOne KV. A failed sync fails the workflow
+   instead of silently leaving the release channel stale.
 
 ### Manual / community Pull Requests
 
@@ -143,16 +149,23 @@ pnpm install
 pnpm run ingest <path/to/plugin.zip> [--changelog "..."]  # ingest ZIP, update metadata & index
 pnpm run generate                                         # validate metadata and write dist/plugins.json
 pnpm run validate                                         # verify committed ZIPs without network access
+REGISTRY_TOKEN=... pnpm run sync:index                    # publish compact JSON to EdgeOne KV
 ```
 
 Generation is deterministic: plugin files are read in file-name order, sorted
 by `order`, serialized with two-space JSON indentation and a trailing newline.
-`updatedAt` is the latest release `publishedAt`, not the generation time.
+`updatedAt` is the latest release `publishedAt`, not the generation time. The
+committed mirror stays readable for diffs; only the sync payload uses compact
+JSON. The sync command rebuilds and validates the same schema-v1 index, limits
+its UTF-8 payload to 256 KiB, and never trims immutable releases or changelogs.
+`REGISTRY_SYNC_URL` can override the default API endpoint for a test deployment.
 
 ## CI
 
 `.github/workflows/registry.yml` installs dependencies, regenerates the index,
 fails if `dist/plugins.json` differs from the committed file, and validates all
 committed ZIPs offline. It also uploads the generated index as a workflow
-artifact for inspection. No deployment credentials or cross-repository tokens
-are required.
+artifact for inspection. Pushes to `main` run a serialized sync job after
+validation. Configure the `REGISTRY_TOKEN` Actions secret with the same value
+as the EdgeOne function environment variable; this token is separate from the
+application release credential.
