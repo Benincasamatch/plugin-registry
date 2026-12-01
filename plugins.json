@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T07:59:09Z",
+  "updatedAt": "2026-12-01T10:01:00Z",
   "plugins": [
     {
       "id": "community.theme.yuna",
@@ -432,6 +432,45 @@
           "size": 98685,
           "publishedAt": "2026-11-29T05:08:46Z",
           "changelog": "Material 3 Expressive 社区版首次收录。主题与界面可独立使用；原生触觉和壁纸取色为可选能力。"
+        }
+      ]
+    },
+    {
+      "id": "ysu.library-seat",
+      "name": "图书馆座位预约",
+      "summary": "燕山大学图书馆共享空间座位预约（平面图与列表双视图）、研讨间预约、我的预约管理（暂离/续座/签离/取消）、信用记录与首页总览卡片。",
+      "author": "Orahako",
+      "trust": "official",
+      "categories": [
+        "campus"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "apiVersion": 1,
+          "hosts": [
+            "seat.ysu.edu.cn"
+          ],
+          "inject": [
+            "ui",
+            "slots",
+            "router",
+            "i18n",
+            "storage",
+            "provider",
+            "session"
+          ],
+          "requires": {
+            "ysu.provider": "^1.0.0"
+          },
+          "platforms": [
+            "web",
+            "android"
+          ],
+          "zipUrl": "https://raw.githubusercontent.com/Youwenqwq/orahako-plugin-registry/main/dist/plugins/ysu.library-seat/1.0.0.zip",
+          "sha256": "766abb00dcc640a9b9e252dd1d8dcb610d80f4527371a20eb213ed84f24e3991",
+          "size": 33579,
+          "publishedAt": "2026-12-01T10:01:00Z"
         }
       ]
     }
