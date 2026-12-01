@@ -4,19 +4,59 @@
   "summary": "热榜、帖子、消息与个人账户。",
   "author": "Orahako",
   "homepage": "https://github.com/Youwenqwq/orahako-official-plugins/tree/main/plugins/skbird",
-  "categories": ["toybox"],
+  "categories": [
+    "toybox"
+  ],
   "repository": "Youwenqwq/orahako-official-plugins",
   "sourcePath": "plugins/skbird",
   "trust": "official",
   "order": 5,
   "versions": [
     {
+      "version": "1.1.0",
+      "apiVersion": 1,
+      "minAppVersion": "0.15.0",
+      "nativeCapabilities": [
+        "native.files@1"
+      ],
+      "inject": [
+        "ui",
+        "slots",
+        "router",
+        "i18n",
+        "http",
+        "storage",
+        "native"
+      ],
+      "platforms": [
+        "web",
+        "android"
+      ],
+      "zipUrl": "https://raw.githubusercontent.com/Youwenqwq/orahako-plugin-registry/main/dist/plugins/orahako.skbird/1.1.0.zip",
+      "sha256": "38b213a2b55b8f363a936014a698e44768fc694baf23d867977531922ed9a743",
+      "size": 26331,
+      "publishedAt": "2026-12-01T06:30:27Z"
+    },
+    {
       "version": "1.0.1",
       "apiVersion": 1,
       "minAppVersion": "0.15.0",
-      "nativeCapabilities": ["native.files@1"],
-      "inject": ["ui", "slots", "router", "i18n", "http", "storage", "native"],
-      "platforms": ["web", "android"],
+      "nativeCapabilities": [
+        "native.files@1"
+      ],
+      "inject": [
+        "ui",
+        "slots",
+        "router",
+        "i18n",
+        "http",
+        "storage",
+        "native"
+      ],
+      "platforms": [
+        "web",
+        "android"
+      ],
       "zipUrl": "https://raw.githubusercontent.com/Youwenqwq/orahako-plugin-registry/main/dist/plugins/orahako.skbird/1.0.1.zip",
       "sha256": "fc6ebdcc551961de4106a92dcc3c34697ff3d28d64965de19e3cb2797812c4b2",
       "size": 23325,
@@ -27,9 +67,22 @@
       "version": "1.0.0",
       "apiVersion": 1,
       "minAppVersion": "0.16.0",
-      "nativeCapabilities": ["native.files@1"],
-      "inject": ["ui", "slots", "router", "i18n", "http", "storage", "native"],
-      "platforms": ["web", "android"],
+      "nativeCapabilities": [
+        "native.files@1"
+      ],
+      "inject": [
+        "ui",
+        "slots",
+        "router",
+        "i18n",
+        "http",
+        "storage",
+        "native"
+      ],
+      "platforms": [
+        "web",
+        "android"
+      ],
       "zipUrl": "https://raw.githubusercontent.com/Youwenqwq/orahako-plugin-registry/main/dist/plugins/orahako.skbird/1.0.0.zip",
       "sha256": "95f7eaaf562daf9d213833be23d2c9598cd5bd7cdf2a4804135160ef7d02df49",
       "size": 22938,
