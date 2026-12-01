@@ -113,6 +113,22 @@
       ],
       "versions": [
         {
+          "version": "1.0.2",
+          "apiVersion": 1,
+          "minAppVersion": "0.15.0",
+          "inject": [
+            "ui"
+          ],
+          "platforms": [
+            "web",
+            "android"
+          ],
+          "zipUrl": "https://raw.githubusercontent.com/Youwenqwq/orahako-plugin-registry/main/dist/plugins/community.theme.arknights/1.0.2.zip",
+          "sha256": "6104902434c78eeb1e278deed78007913c60d90887230ac3ba4b43da8e6bd24f",
+          "size": 8962,
+          "publishedAt": "2026-12-01T06:30:33Z"
+        },
+        {
           "version": "1.0.1",
           "apiVersion": 1,
           "minAppVersion": "0.15.0",
