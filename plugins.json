@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T11:53:06Z",
+  "updatedAt": "2026-12-01T17:08:46Z",
   "plugins": [
     {
       "id": "community.theme.yuna",
@@ -521,6 +521,41 @@
           "sha256": "766abb00dcc640a9b9e252dd1d8dcb610d80f4527371a20eb213ed84f24e3991",
           "size": 33579,
           "publishedAt": "2026-12-01T10:01:00Z"
+        }
+      ]
+    },
+    {
+      "id": "ysu.meter",
+      "name": "空调电费",
+      "summary": "燕山大学宿舍空调智能水电表余额、用电趋势与充值记录查询",
+      "author": "Orahako",
+      "trust": "official",
+      "categories": [
+        "campus"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "apiVersion": 1,
+          "hosts": [
+            "xqh5.17wanxiao.com"
+          ],
+          "inject": [
+            "ui",
+            "slots",
+            "router",
+            "i18n",
+            "storage",
+            "http"
+          ],
+          "platforms": [
+            "web",
+            "android"
+          ],
+          "zipUrl": "https://raw.githubusercontent.com/Youwenqwq/orahako-plugin-registry/main/dist/plugins/ysu.meter/1.0.0.zip",
+          "sha256": "6ca5d1257f9aa19590c3daa6de152444ce11160862a0be3b166fc6444c744181",
+          "size": 10748,
+          "publishedAt": "2026-12-01T17:08:46Z"
         }
       ]
     }
