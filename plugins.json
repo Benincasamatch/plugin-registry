@@ -8,7 +8,7 @@
       "summary": "102 编辑海报、明日方舟工程终端、红魔馆典雅档案与红魔馆 2.0 哥特礼堂；遵循 YUNA 移动端规范，均支持浅色、深色与跟随系统。",
       "author": "QS-Ling",
       "trust": "verified",
-      "homepage": "https://github.com/Youwenqwq/orahako-plugins/tree/main/plugins/theme-yuna",
+      "homepage": "https://github.com/QS-Ling/orahako-plugins/tree/main/plugins/theme-yuna",
       "categories": [
         "theme"
       ],
@@ -400,9 +400,9 @@
       "id": "community.campus-charge",
       "name": "校园充电",
       "summary": "仅限东区：个人 Token 直连查询东区 A01–A20 充电桩空闲端口，支持常用收藏、本地端口备注与完整 Token 获取引导。",
-      "author": "Orahako Community",
+      "author": "QS-Ling",
       "trust": "verified",
-      "homepage": "https://github.com/Youwenqwq/orahako-plugins/tree/main/plugins/campus-charge",
+      "homepage": "https://github.com/QS-Ling/orahako-plugins/tree/main/plugins/campus-charge",
       "categories": [
         "campus"
       ],
