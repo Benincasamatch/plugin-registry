@@ -7,8 +7,8 @@
       "name": "YUNA 四皮肤主题",
       "summary": "102 编辑海报、明日方舟工程终端、红魔馆典雅档案与红魔馆 2.0 哥特礼堂；遵循 YUNA 移动端规范，均支持浅色、深色与跟随系统。",
       "author": "QS-Ling",
-      "trust": "official",
-      "homepage": "https://github.com/Youwenqwq/orahako-official-plugins/tree/main/plugins/theme-yuna",
+      "trust": "verified",
+      "homepage": "https://github.com/Youwenqwq/orahako-plugins/tree/main/plugins/theme-yuna",
       "categories": [
         "theme"
       ],
@@ -106,8 +106,8 @@
       "name": "明日方舟 × 新粗野主义",
       "summary": "罗德岛终端视觉体系：石墨画布、2px 墨边、零圆角、硬偏移阴影、工程网格与青色信号。",
       "author": "heshuoshuo0512",
-      "trust": "official",
-      "homepage": "https://github.com/Youwenqwq/orahako-official-plugins/tree/main/plugins/theme-arknights",
+      "trust": "verified",
+      "homepage": "https://github.com/Youwenqwq/orahako-plugins/tree/main/plugins/theme-arknights",
       "categories": [
         "theme"
       ],
@@ -169,8 +169,8 @@
       "name": "森空鸟",
       "summary": "热榜、帖子、消息与个人账户。",
       "author": "Orahako",
-      "trust": "official",
-      "homepage": "https://github.com/Youwenqwq/orahako-official-plugins/tree/main/plugins/skbird",
+      "trust": "verified",
+      "homepage": "https://github.com/Youwenqwq/orahako-plugins/tree/main/plugins/skbird",
       "categories": [
         "toybox"
       ],
@@ -319,8 +319,8 @@
       "name": "Windows 98 桌面",
       "summary": "经典 Windows 98 风格多窗口 Web 桌面环境，支持自由拖拽、八向缩放、平铺与层叠、开始菜单、任务栏、内置资源管理器与显示属性（壁纸与配色方案）。",
       "author": "Youwenqwq",
-      "trust": "official",
-      "homepage": "https://github.com/Youwenqwq/orahako-official-plugins/tree/main/plugins/shell-win98",
+      "trust": "verified",
+      "homepage": "https://github.com/Youwenqwq/orahako-plugins/tree/main/plugins/shell-win98",
       "categories": [
         "appearance"
       ],
@@ -401,8 +401,8 @@
       "name": "校园充电",
       "summary": "仅限东区：个人 Token 直连查询东区 A01–A20 充电桩空闲端口，支持常用收藏、本地端口备注与完整 Token 获取引导。",
       "author": "Orahako Community",
-      "trust": "official",
-      "homepage": "https://github.com/Youwenqwq/orahako-official-plugins/tree/main/plugins/campus-charge",
+      "trust": "verified",
+      "homepage": "https://github.com/Youwenqwq/orahako-plugins/tree/main/plugins/campus-charge",
       "categories": [
         "campus"
       ],
@@ -478,7 +478,7 @@
       "name": "Material 3 Expressive",
       "summary": "Material 3 Expressive 主题、界面、弹簧动效与交互实验室。原生震动和壁纸取色在支持的宿主上可用。",
       "author": "oaminoac",
-      "trust": "community",
+      "trust": "verified",
       "homepage": "https://github.com/oaminoac/orahako-material-expressive",
       "categories": [
         "theme",
@@ -517,7 +517,7 @@
       "name": "图书馆座位预约",
       "summary": "燕山大学图书馆共享空间座位预约（平面图与列表双视图）、研讨间预约、我的预约管理（暂离/续座/签离/取消）、信用记录与首页总览卡片。",
       "author": "Orahako",
-      "trust": "official",
+      "trust": "verified",
       "categories": [
         "campus"
       ],
@@ -610,7 +610,7 @@
       "name": "空调电费",
       "summary": "燕山大学宿舍空调智能水电表余额、用电趋势与充值记录查询",
       "author": "Orahako",
-      "trust": "official",
+      "trust": "verified",
       "categories": [
         "campus"
       ],
@@ -668,7 +668,7 @@
       "name": "一卡通余额",
       "summary": "校园一卡通余额、卡片状态查询与总览摘要卡片",
       "author": "kindness314",
-      "trust": "community",
+      "trust": "verified",
       "homepage": "https://github.com/kindness314/HYS_kindness",
       "categories": [
         "campus"
@@ -707,7 +707,7 @@
       "name": "缴费查询",
       "summary": "查询燕山大学已缴及待缴费用，打开应用时提醒未缴金额。",
       "author": "kindness314",
-      "trust": "community",
+      "trust": "verified",
       "homepage": "https://github.com/kindness314/HYS_kindness",
       "categories": [
         "campus"
