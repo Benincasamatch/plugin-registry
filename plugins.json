@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T18:21:54Z",
+  "updatedAt": "2026-12-02T18:24:07Z",
   "plugins": [
     {
       "id": "community.theme.yuna",
@@ -326,6 +326,30 @@
       ],
       "versions": [
         {
+          "version": "1.0.2",
+          "apiVersion": 1,
+          "inject": [
+            "ui",
+            "slots",
+            "router",
+            "navigation",
+            "i18n",
+            "storage",
+            "assets"
+          ],
+          "platforms": [
+            "web",
+            "android"
+          ],
+          "formFactors": [
+            "desktop"
+          ],
+          "zipUrl": "https://orahako-cdn.uwen.me/plugins/orahako.shell.win98/1.0.2.zip",
+          "sha256": "2edcb37f0917c307422ede8ba8f74f9d344f71e946e393360152dccb799fd65d",
+          "size": 42040,
+          "publishedAt": "2026-12-02T18:24:07Z"
+        },
+        {
           "version": "1.0.1",
           "apiVersion": 1,
           "inject": [
@@ -591,6 +615,29 @@
         "campus"
       ],
       "versions": [
+        {
+          "version": "1.1.0",
+          "apiVersion": 1,
+          "hosts": [
+            "xqh5.17wanxiao.com"
+          ],
+          "inject": [
+            "ui",
+            "slots",
+            "router",
+            "i18n",
+            "storage",
+            "http"
+          ],
+          "platforms": [
+            "web",
+            "android"
+          ],
+          "zipUrl": "https://orahako-cdn.uwen.me/plugins/ysu.meter/1.1.0.zip",
+          "sha256": "5ecca2bbb2ffa384eea0cba09642bdb66deb022209ccfc4382ffc087459209d2",
+          "size": 12076,
+          "publishedAt": "2026-12-02T18:24:01Z"
+        },
         {
           "version": "1.0.0",
           "apiVersion": 1,
