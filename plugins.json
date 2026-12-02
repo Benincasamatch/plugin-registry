@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T17:08:46Z",
+  "updatedAt": "2026-12-02T16:36:34Z",
   "plugins": [
     {
       "id": "community.theme.yuna",
@@ -558,6 +558,85 @@
           "publishedAt": "2026-12-01T17:08:46Z"
         }
       ]
+    },
+    {
+      "id": "kindness.ecard",
+      "name": "一卡通余额",
+      "summary": "校园一卡通余额、卡片状态查询与总览摘要卡片",
+      "author": "kindness314",
+      "trust": "community",
+      "homepage": "https://github.com/kindness314/HYS_kindness",
+      "categories": [
+        "campus"
+      ],
+      "versions": [
+        {
+          "version": "1.0.1",
+          "apiVersion": 1,
+          "minAppVersion": "0.15.0-canary.7",
+          "hosts": [
+            "ehall.ysu.edu.cn"
+          ],
+          "inject": [
+            "ui",
+            "slots",
+            "router",
+            "i18n",
+            "provider",
+            "session",
+            "query"
+          ],
+          "platforms": [
+            "web",
+            "android"
+          ],
+          "zipUrl": "https://orahako-cdn.uwen.me/plugins/kindness.ecard/1.0.1.zip",
+          "sha256": "b5b2be89b707ac226a629e1eda03ce5115203f0bfc1569aa51c55640da77282c",
+          "size": 22981,
+          "publishedAt": "2026-12-02T16:36:28Z",
+          "changelog": "收录社区版燕大一卡通余额插件 1.0.1。"
+        }
+      ]
+    },
+    {
+      "id": "kindness.epay",
+      "name": "缴费查询",
+      "summary": "查询燕山大学已缴及待缴费用，打开应用时提醒未缴金额。",
+      "author": "kindness314",
+      "trust": "community",
+      "homepage": "https://github.com/kindness314/HYS_kindness",
+      "categories": [
+        "campus"
+      ],
+      "versions": [
+        {
+          "version": "1.0.1",
+          "apiVersion": 1,
+          "minAppVersion": "0.15.0-canary.7",
+          "hosts": [
+            "epay.ysu.edu.cn"
+          ],
+          "inject": [
+            "ui",
+            "slots",
+            "router",
+            "i18n",
+            "storage",
+            "provider",
+            "session",
+            "query"
+          ],
+          "platforms": [
+            "web",
+            "android"
+          ],
+          "zipUrl": "https://orahako-cdn.uwen.me/plugins/kindness.epay/1.0.1.zip",
+          "sha256": "1b088e964ef39413f0574d93d5891ed9ad393dea4ced3ae6f4d2126e8bab880a",
+          "size": 24903,
+          "publishedAt": "2026-12-02T16:36:34Z",
+          "changelog": "收录社区版燕大缴费查询插件 1.0.1。"
+        }
+      ]
     }
   ],
   "bundles": [
@@ -575,8 +654,8 @@
         "orahako.student-info",
         "orahako.training-plan",
         "orahako.evaluation",
-        "orahako.ecard",
-        "orahako.epay",
+        "kindness.ecard",
+        "kindness.epay",
         "orahako.labor",
         "orahako.credits",
         "orahako.comprehensive"
