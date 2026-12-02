@@ -518,6 +518,7 @@
       "summary": "燕山大学图书馆共享空间座位预约（平面图与列表双视图）、研讨间预约、我的预约管理（暂离/续座/签离/取消）、信用记录与首页总览卡片。",
       "author": "Orahako",
       "trust": "verified",
+      "homepage": "https://github.com/Youwenqwq/orahako-plugins/tree/main/plugins/ysu-library-seat",
       "categories": [
         "campus"
       ],
@@ -611,6 +612,7 @@
       "summary": "燕山大学宿舍空调智能水电表余额、用电趋势与充值记录查询",
       "author": "Orahako",
       "trust": "verified",
+      "homepage": "https://github.com/Youwenqwq/orahako-plugins/tree/main/plugins/ysu-meter",
       "categories": [
         "campus"
       ],
