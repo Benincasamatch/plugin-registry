@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T16:55:18Z",
+  "updatedAt": "2026-12-05T18:01:50Z",
   "plugins": [
     {
       "id": "community.theme.yuna",
@@ -355,6 +355,30 @@
         "appearance"
       ],
       "versions": [
+        {
+          "version": "1.0.3",
+          "apiVersion": 1,
+          "inject": [
+            "ui",
+            "slots",
+            "router",
+            "navigation",
+            "i18n",
+            "storage",
+            "assets"
+          ],
+          "platforms": [
+            "web",
+            "android"
+          ],
+          "formFactors": [
+            "desktop"
+          ],
+          "zipUrl": "https://orahako-cdn.uwen.me/plugins/orahako.shell.win98/1.0.3.zip",
+          "sha256": "941e5d32b552dc6dafc40ba654e106ee886f30b0eebe3cafe96d37275f6fbc8d",
+          "size": 43929,
+          "publishedAt": "2026-12-05T18:01:50Z"
+        },
         {
           "version": "1.0.2",
           "apiVersion": 1,
