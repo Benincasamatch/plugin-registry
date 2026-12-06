@@ -14,7 +14,7 @@
     {
       "version": "1.0.0",
       "apiVersion": 1,
-      "minAppVersion": "0.15.0",
+      "minAppVersion": "0.15.0-canary.20",
       "hosts": [
         "jukebox.yuna.welain.com"
       ],
@@ -35,11 +35,11 @@
         "android"
       ],
       "zipUrl": "https://orahako-cdn.uwen.me/plugins/community.yuzu-jukebox/1.0.0.zip",
-      "sha256": "c1b9d3e26e97c5340f7bfd96d63631054e9dd3a5f9be2792c209d789e1e8c483",
-      "size": 77143,
-      "publishedAt": "2026-12-06T11:20:08Z",
+      "sha256": "107fb8f1a6528ff5c01980635b9f6d250680399f4a3b9e34d3fd362cb896b551",
+      "size": 77212,
+      "publishedAt": "2026-12-06T11:57:53Z",
       "changelog": "首个正式版本：房间实时播放进度与双语歌词、全屏播放器、多音源搜歌与点歌队列、歌单管理与电台模式；支持 ClockSync 校时同步听歌、OIDC 设备码登录、安全存储凭据，以及桌面侧栏/移动浮条/首页卡片等宿主集成。",
-      "sourceRef": "1097798e92a9156985b1fe6bcc6857179517eb8d"
+      "sourceRef": "90442b4d07043c5e7f6ba1460d8738224cd56559"
     }
   ]
 }
