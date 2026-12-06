@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T07:19:56Z",
+  "updatedAt": "2026-12-06T07:20:27Z",
   "plugins": [
     {
       "id": "community.theme.yuna",
@@ -168,13 +168,43 @@
       "id": "orahako.skbird",
       "name": "森空鸟",
       "summary": "热榜、帖子、消息与个人账户。",
-      "author": "Orahako",
+      "author": "Youwenqwq",
       "trust": "verified",
       "homepage": "https://github.com/Youwenqwq/orahako-plugins/tree/main/plugins/skbird",
       "categories": [
         "toybox"
       ],
       "versions": [
+        {
+          "version": "1.1.5",
+          "apiVersion": 1,
+          "minAppVersion": "0.15.0",
+          "nativeCapabilities": [
+            "native.files@1"
+          ],
+          "hosts": [
+            "api.app.zanao.com",
+            "b1.cdn.zanao.com",
+            "thirdwx.qlogo.cn"
+          ],
+          "inject": [
+            "ui",
+            "slots",
+            "router",
+            "i18n",
+            "http",
+            "storage",
+            "native"
+          ],
+          "platforms": [
+            "web",
+            "android"
+          ],
+          "zipUrl": "https://orahako-cdn.uwen.me/plugins/orahako.skbird/1.1.5.zip",
+          "sha256": "55f57490893a19e45abdce0e1649ec6bce3fd4df5aa514495c7fc1c3d2db6965",
+          "size": 30250,
+          "publishedAt": "2026-12-06T07:20:27Z"
+        },
         {
           "version": "1.1.4",
           "apiVersion": 1,
@@ -823,13 +853,37 @@
       "id": "ysu.meter",
       "name": "空调电费",
       "summary": "燕山大学宿舍空调智能水电表余额、用电趋势与充值记录查询",
-      "author": "Orahako",
+      "author": "Youwenqwq",
       "trust": "verified",
       "homepage": "https://github.com/Youwenqwq/orahako-plugins/tree/main/plugins/ysu-meter",
       "categories": [
         "campus"
       ],
       "versions": [
+        {
+          "version": "1.1.1",
+          "apiVersion": 1,
+          "minAppVersion": "0.15.0",
+          "hosts": [
+            "xqh5.17wanxiao.com"
+          ],
+          "inject": [
+            "ui",
+            "slots",
+            "router",
+            "i18n",
+            "storage",
+            "http"
+          ],
+          "platforms": [
+            "web",
+            "android"
+          ],
+          "zipUrl": "https://orahako-cdn.uwen.me/plugins/ysu.meter/1.1.1.zip",
+          "sha256": "a73d12fecddcf1327d6745481aa47abddca9c9d3fa9a8a429a7107e5d9e2e107",
+          "size": 12257,
+          "publishedAt": "2026-12-06T07:20:16Z"
+        },
         {
           "version": "1.1.0",
           "apiVersion": 1,
