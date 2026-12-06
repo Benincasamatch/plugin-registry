@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T05:46:23Z",
+  "updatedAt": "2026-12-06T07:19:56Z",
   "plugins": [
     {
       "id": "community.theme.yuna",
@@ -386,6 +386,31 @@
       ],
       "versions": [
         {
+          "version": "1.0.4",
+          "apiVersion": 1,
+          "minAppVersion": "0.15.0",
+          "inject": [
+            "ui",
+            "slots",
+            "router",
+            "navigation",
+            "i18n",
+            "storage",
+            "assets"
+          ],
+          "platforms": [
+            "web",
+            "android"
+          ],
+          "formFactors": [
+            "desktop"
+          ],
+          "zipUrl": "https://orahako-cdn.uwen.me/plugins/orahako.shell.win98/1.0.4.zip",
+          "sha256": "b31768bd18ab7a90c7148ceb1cce654a646c6b3ce50fc951718a97e3b34370fe",
+          "size": 43864,
+          "publishedAt": "2026-12-06T07:19:56Z"
+        },
+        {
           "version": "1.0.3",
           "apiVersion": 1,
           "inject": [
@@ -625,13 +650,40 @@
       "id": "ysu.library-seat",
       "name": "图书馆座位预约",
       "summary": "燕山大学图书馆共享空间座位预约（平面图与列表双视图）、研讨间预约、我的预约管理（暂离/续座/签离/取消）、信用记录与首页总览卡片。",
-      "author": "Orahako",
+      "author": "Youwenqwq",
       "trust": "verified",
       "homepage": "https://github.com/Youwenqwq/orahako-plugins/tree/main/plugins/ysu-library-seat",
       "categories": [
         "campus"
       ],
       "versions": [
+        {
+          "version": "1.0.5",
+          "apiVersion": 1,
+          "minAppVersion": "0.15.0",
+          "hosts": [
+            "seat.ysu.edu.cn"
+          ],
+          "inject": [
+            "ui",
+            "router",
+            "i18n",
+            "storage",
+            "provider",
+            "session"
+          ],
+          "requires": {
+            "ysu.provider": "^1.0.0"
+          },
+          "platforms": [
+            "web",
+            "android"
+          ],
+          "zipUrl": "https://orahako-cdn.uwen.me/plugins/ysu.library-seat/1.0.5.zip",
+          "sha256": "1e9305b4297049a257a3b72aaa365465d0e9c872298304fd6add71cb4ebabdb8",
+          "size": 33246,
+          "publishedAt": "2026-12-06T07:19:52Z"
+        },
         {
           "version": "1.0.4",
           "apiVersion": 1,
