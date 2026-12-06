@@ -1,0 +1,45 @@
+{
+  "id": "community.yuzu-jukebox",
+  "name": "Yuzu Jukebox",
+  "summary": "连接 Yuzu Jukebox 多人协同点歌房：在 Orahako 中实时展示播放进度与歌词、点歌切歌控制、总览状态卡片，以及支持时钟对齐与全局浮条的同步听歌。",
+  "author": "Benincasamatch",
+  "homepage": "https://github.com/Benincasamatch/orahako-yuzu-jukebox",
+  "categories": [
+    "entertainment"
+  ],
+  "repository": "Benincasamatch/orahako-yuzu-jukebox",
+  "trust": "verified",
+  "order": 13,
+  "versions": [
+    {
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "minAppVersion": "0.15.0",
+      "hosts": [
+        "jukebox.yuna.welain.com"
+      ],
+      "inject": [
+        "ui",
+        "slots",
+        "settings",
+        "router",
+        "i18n",
+        "storage",
+        "http"
+      ],
+      "requires": {
+        "orahako.shell": "^1.0.0"
+      },
+      "platforms": [
+        "web",
+        "android"
+      ],
+      "zipUrl": "https://orahako-cdn.uwen.me/plugins/community.yuzu-jukebox/1.0.0.zip",
+      "sha256": "c1b9d3e26e97c5340f7bfd96d63631054e9dd3a5f9be2792c209d789e1e8c483",
+      "size": 77143,
+      "publishedAt": "2026-12-06T11:20:08Z",
+      "changelog": "首个正式版本：房间实时播放进度与双语歌词、全屏播放器、多音源搜歌与点歌队列、歌单管理与电台模式；支持 ClockSync 校时同步听歌、OIDC 设备码登录、安全存储凭据，以及桌面侧栏/移动浮条/首页卡片等宿主集成。",
+      "sourceRef": "1097798e92a9156985b1fe6bcc6857179517eb8d"
+    }
+  ]
+}
