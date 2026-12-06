@@ -1,0 +1,46 @@
+{
+  "id": "community.yuzu-jukebox",
+  "name": "Yuzu Jukebox",
+  "summary": "连接 Yuzu Jukebox 多人协同点歌房：在 Orahako 中实时展示播放进度与歌词、点歌切歌控制、总览状态卡片，以及支持时钟对齐与全局浮条的同步听歌。",
+  "author": "Benincasamatch",
+  "homepage": "https://github.com/Benincasamatch/orahako-yuzu-jukebox",
+  "categories": [
+    "entertainment"
+  ],
+  "repository": "Benincasamatch/orahako-yuzu-jukebox",
+  "trust": "verified",
+  "order": 13,
+  "versions": [
+    {
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "minAppVersion": "0.15.0",
+      "hosts": [
+        "jukebox.yuna.welain.com",
+        "music.102.yuna.team"
+      ],
+      "inject": [
+        "ui",
+        "slots",
+        "settings",
+        "router",
+        "i18n",
+        "storage",
+        "http"
+      ],
+      "requires": {
+        "orahako.shell": "^1.0.0"
+      },
+      "platforms": [
+        "web",
+        "android"
+      ],
+      "zipUrl": "https://orahako-cdn.uwen.me/plugins/community.yuzu-jukebox/1.0.0.zip",
+      "sha256": "ab19eb58b4011c9ef6113c9dcde31d36c2bc271c43b64662fe24861bcf514fc5",
+      "size": 56573,
+      "publishedAt": "2026-12-06T09:47:02Z",
+      "changelog": "首个稳定版：同步滚动歌词与完全全屏播放器；服务器级安全草稿与房间密码；搜索/歌手专辑/电台分页、歌单封面与批量队列操作。",
+      "sourceRef": "v1.0.0"
+    }
+  ]
+}
