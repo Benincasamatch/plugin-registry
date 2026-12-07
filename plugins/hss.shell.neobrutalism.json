@@ -1,0 +1,40 @@
+{
+  "id": "hss.shell.neobrutalism",
+  "name": "新粗野主义界面",
+  "summary": "可自由编排的多色高饱和新粗野主义独立壳层（Shell）：内置三套空间排布骨架、四套粗野流派、四套多色波普撞色印版与全域机械震动触感引擎。",
+  "author": "heshuoshuo0512",
+  "homepage": "https://github.com/heshuoshuo0512/hss-orahako-plugins/tree/main/plugins/shell-neobrutalism",
+  "categories": [
+    "appearance"
+  ],
+  "repository": "heshuoshuo0512/hss-orahako-plugins",
+  "sourcePath": "plugins/shell-neobrutalism",
+  "trust": "verified",
+  "order": 14,
+  "versions": [
+    {
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "minAppVersion": "0.15.0",
+      "inject": [
+        "ui",
+        "slots",
+        "router",
+        "navigation",
+        "i18n",
+        "storage",
+        "assets"
+      ],
+      "platforms": [
+        "web",
+        "android"
+      ],
+      "zipUrl": "https://orahako-cdn.uwen.me/plugins/hss.shell.neobrutalism/1.0.0.zip",
+      "sha256": "e8c2f39d96246bae1d57c185ed194865c74238e9cb0f89e8de5d1d11cdee089c",
+      "size": 109561,
+      "publishedAt": "2026-12-07T16:53:19Z",
+      "changelog": "首个正式版本：面向移动端与桌面端的多色高饱和新粗野主义独立壳层（Shell）。内置三套物理空间排布骨架（海报底键/画报顶栏/悬浮街机）、四套粗野流派风格（硬核直角/街头拼贴/波普圆角/紧凑档案）、四套多色波普撞色印版（含 8 色课表贴纸）、内置 SIL OFL 几何重黑/窄体字库，以及适配 native.haptics@1 与定制 ROM 直驱回退的全域机械触感震动引擎。",
+      "sourceRef": "f83345368502c6fd2e64394ca997f1fce77a1009"
+    }
+  ]
+}
