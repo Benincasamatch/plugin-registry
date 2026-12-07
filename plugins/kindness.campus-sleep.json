@@ -1,0 +1,36 @@
+{
+  "id": "kindness.campus-sleep",
+  "name": "今日校园sleep",
+  "summary": "每次打开页面前，随机展示 10–90 秒的加载界面。",
+  "author": "kindness314",
+  "homepage": "https://github.com/kindness314/HYS_kindness/tree/release/campus-1.0.0/plugins/campus-sleep",
+  "categories": [
+    "toybox"
+  ],
+  "repository": "kindness314/HYS_kindness",
+  "sourcePath": "plugins/campus-sleep",
+  "trust": "verified",
+  "order": 15,
+  "versions": [
+    {
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "minAppVersion": "0.15.0-canary.8",
+      "inject": [
+        "slots",
+        "router",
+        "navigation"
+      ],
+      "platforms": [
+        "web",
+        "android"
+      ],
+      "zipUrl": "https://orahako-cdn.uwen.me/plugins/kindness.campus-sleep/1.0.0.zip",
+      "sha256": "3b97b1c3ef81eeee243f9123f4ec160dd99bac6dbf8f6393156a63dc5b3a5300",
+      "size": 17572,
+      "publishedAt": "2026-12-07T06:22:07Z",
+      "changelog": "首个正式版，页面打开前随机等待 10–90 秒，支持跳过和直接返回上一页。",
+      "sourceRef": "61406cd2fdec44c2992bdb8489a604521dbf7aa5"
+    }
+  ]
+}

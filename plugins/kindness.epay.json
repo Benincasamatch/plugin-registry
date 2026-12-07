@@ -13,6 +13,33 @@
   "order": 12,
   "versions": [
     {
+      "version": "1.0.5",
+      "apiVersion": 1,
+      "minAppVersion": "0.15.0-canary.8",
+      "hosts": [
+        "epay.ysu.edu.cn"
+      ],
+      "inject": [
+        "ui",
+        "slots",
+        "i18n",
+        "storage",
+        "provider",
+        "session",
+        "query"
+      ],
+      "platforms": [
+        "web",
+        "android"
+      ],
+      "zipUrl": "https://orahako-cdn.uwen.me/plugins/kindness.epay/1.0.5.zip",
+      "sha256": "e294add7585b222b42ee410df7cc2c3b8d439882bc98dd0f9b08cac545b5f900",
+      "size": 29635,
+      "publishedAt": "2026-12-07T16:59:30Z",
+      "changelog": "采用教务 SDK 的活跃会话查询与 CAS 助手，保留票据和缓存保护。",
+      "sourceRef": "7d39fdc3556ec98eb6caa6b76d5c059d38f3b344"
+    },
+    {
       "version": "1.0.4",
       "apiVersion": 1,
       "minAppVersion": "0.15.0-canary.8",

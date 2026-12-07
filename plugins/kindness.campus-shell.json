@@ -1,0 +1,44 @@
+{
+  "id": "kindness.campus-shell",
+  "name": "今日校园界面",
+  "summary": "五栏校园界面，接入酸橙盒课表、日程通知和现代文学好句。",
+  "author": "kindness314",
+  "homepage": "https://github.com/kindness314/HYS_kindness/tree/release/campus-1.0.0/plugins/campus-shell",
+  "categories": [
+    "shell"
+  ],
+  "repository": "kindness314/HYS_kindness",
+  "sourcePath": "plugins/campus-shell",
+  "trust": "verified",
+  "order": 14,
+  "versions": [
+    {
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "minAppVersion": "0.15.0-canary.8",
+      "inject": [
+        "ui",
+        "slots",
+        "router",
+        "navigation",
+        "i18n",
+        "storage",
+        "assets",
+        "settings"
+      ],
+      "platforms": [
+        "web",
+        "android"
+      ],
+      "formFactors": [
+        "mobile"
+      ],
+      "zipUrl": "https://orahako-cdn.uwen.me/plugins/kindness.campus-shell/1.0.0.zip",
+      "sha256": "c117b03e8b62dd061842bfbeafd90bf9a3b1820b64dd4eb221c38b58317e91a6",
+      "size": 2259746,
+      "publishedAt": "2026-12-07T06:22:02Z",
+      "changelog": "首个正式版，提供手机端校园五栏界面、教务课表、宿主服务入口和离线选句。",
+      "sourceRef": "61406cd2fdec44c2992bdb8489a604521dbf7aa5"
+    }
+  ]
+}

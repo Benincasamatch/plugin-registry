@@ -33,6 +33,12 @@
         "orahako.student-info",
         "orahako.skbird"
       ]
+    },
+    {
+      "id": "ysu.kindness-campus",
+      "name": "今日校园界面 + Sleep",
+      "schoolId": "ysu",
+      "pluginIds": ["kindness.campus-shell", "kindness.campus-sleep"]
     }
   ]
 }
