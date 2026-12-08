@@ -11,6 +11,36 @@
   "trust": "verified",
   "versions": [
     {
+      "version": "1.1.0",
+      "apiVersion": 1,
+      "minAppVersion": "0.15.0-canary.20",
+      "hosts": [
+        "jukebox.yuna.welain.com"
+      ],
+      "inject": [
+        "ui",
+        "slots",
+        "settings",
+        "router",
+        "i18n",
+        "storage",
+        "http"
+      ],
+      "requires": {
+        "orahako.shell": "^1.0.0"
+      },
+      "platforms": [
+        "web",
+        "android"
+      ],
+      "zipUrl": "https://orahako-cdn.uwen.me/plugins/community.yuzu-jukebox/1.1.0.zip",
+      "sha256": "e9112837e2fd9450e934625c174e45fef643ed840cb072950044ba24dfb49880",
+      "size": 92225,
+      "publishedAt": "2026-12-08T15:04:22Z",
+      "changelog": "Yuzu Jukebox 1.1.0：重构为 Orahako 原生布局并交由宿主侧栏与作用域顶栏统一导航；首页改版为房间状态条、歌单封面网格、精简电台卡片与双栏列表；其余电台收纳至右上角下拉菜单；支持点击底栏/浮条封面直达带自底部滑入动画的全屏播放器，并新增桌面端浮动队列抽屉、真实封面缩略图与房间选择弹窗。",
+      "sourceRef": "ac6f0ad1c6fb2c366e504aafce6f445e6d42efb2"
+    },
+    {
       "version": "1.0.0",
       "apiVersion": 1,
       "minAppVersion": "0.15.0-canary.20",
