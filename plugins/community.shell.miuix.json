@@ -12,6 +12,33 @@
   "trust": "verified",
   "versions": [
     {
+      "version": "1.1.0",
+      "apiVersion": 1,
+      "minAppVersion": "0.15.0",
+      "inject": [
+        "ui",
+        "slots",
+        "router",
+        "navigation",
+        "i18n",
+        "storage"
+      ],
+      "platforms": [
+        "web",
+        "android"
+      ],
+      "formFactors": [
+        "desktop",
+        "mobile"
+      ],
+      "zipUrl": "https://orahako-cdn.uwen.me/plugins/community.shell.miuix/1.1.0.zip",
+      "sha256": "a77c7d733141ae044de2e752cd65349b7c00b8b2b7230923d4c88d371e5aed5e",
+      "size": 104939,
+      "publishedAt": "2026-12-08T15:04:19Z",
+      "changelog": "HyperOS (MIUIX) 1.1.0：支持在非 MIUIX 外壳下独立加载设置页与外观控件样式、增加未启用外壳提示与一键启用按钮、首次启用自动激活澎湃蓝预设、优化桌面端设置分组与导航显隐，并修复胶囊滑块圆点绘制与侧栏布局。",
+      "sourceRef": "12f5ce385c72ea955500ee391c7d2d2cc0844d10"
+    },
+    {
       "version": "1.0.0",
       "apiVersion": 1,
       "minAppVersion": "0.15.0",
