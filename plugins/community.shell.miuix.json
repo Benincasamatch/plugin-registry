@@ -32,11 +32,11 @@
         "mobile"
       ],
       "zipUrl": "https://orahako-cdn.uwen.me/plugins/community.shell.miuix/1.2.2.zip",
-      "sha256": "f9cd664a045787a7345c16a21d4fdb8b233398b1eaa112a67fd1fcc2bc3b6850",
-      "size": 103717,
-      "publishedAt": "2026-12-08T04:09:10Z",
+      "sha256": "3ec7d30182e5cf06da85066c11db060e487066c9a1a72113cd59c995b15c6011",
+      "size": 103710,
+      "publishedAt": "2026-12-08T04:40:47Z",
       "changelog": "首次收录 HyperOS (MIUIX) 主题与外壳一体化插件（community.shell.miuix@1.2.2）：同时注册澎湃蓝等 7 套独立预设主题与自定义主题，并提供支持主题联动（supportsThemes）、壁纸上传与莫奈取色、纯色/半透明/毛玻璃卡片材质、悬浮胶囊/经典底栏导航、可缩放桌面侧栏、大标题顶栏、连续曲率圆角与 Folme 弹簧动效的完整 HyperOS 外壳及统一设置页。",
-      "sourceRef": "0b0d43b3681281a7cbee90e15fcff7482e82cf87"
+      "sourceRef": "56823d643966a45e223997083fcecd14ca110d51"
     }
   ]
 }
