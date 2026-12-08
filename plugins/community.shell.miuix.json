@@ -1,0 +1,42 @@
+{
+  "id": "community.shell.miuix",
+  "name": "HyperOS (MIUIX)",
+  "summary": "主题与外壳一体的 MIUIX 插件：提供 HyperOS (MIUIX) 外壳与多预设独立主题，支持在默认外壳与 HyperOS 外壳中应用主题色、壁纸莫奈取色、材质、导航与动效。",
+  "author": "Benincasamatch",
+  "homepage": "https://github.com/Benincasamatch/orahako-theme-miuix",
+  "categories": [
+    "appearance"
+  ],
+  "repository": "Benincasamatch/orahako-theme-miuix",
+  "sourcePath": "plugins/shell-miuix",
+  "trust": "verified",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "minAppVersion": "0.15.0",
+      "inject": [
+        "ui",
+        "slots",
+        "router",
+        "navigation",
+        "i18n",
+        "storage"
+      ],
+      "platforms": [
+        "web",
+        "android"
+      ],
+      "formFactors": [
+        "desktop",
+        "mobile"
+      ],
+      "zipUrl": "https://orahako-cdn.uwen.me/plugins/community.shell.miuix/1.0.0.zip",
+      "sha256": "03790f080fcf6f0d5fe1d6b50f0c2863ab11e7d365ab4bffa7620baf1dfec8c8",
+      "size": 103708,
+      "publishedAt": "2026-12-08T05:03:34Z",
+      "changelog": "首次收录 HyperOS (MIUIX) 主题与外壳一体化插件（community.shell.miuix@1.0.0）：同时注册澎湃蓝等 7 套独立预设主题与自定义主题，并提供支持主题联动（supportsThemes）、壁纸上传与莫奈取色、纯色/半透明/毛玻璃卡片材质、悬浮胶囊/经典底栏导航、可缩放桌面侧栏、大标题顶栏、连续曲率圆角与 Folme 弹簧动效的完整 HyperOS 外壳及统一设置页。",
+      "sourceRef": "1aab44d9190a87065eaf83e13773ead8b21f73e0"
+    }
+  ]
+}
