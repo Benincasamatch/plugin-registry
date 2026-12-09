@@ -1,0 +1,41 @@
+{
+  "id": "ysu.bus",
+  "name": "校园班车",
+  "summary": "燕山大学东西校区通勤班车实时时刻表、站点预计到站与下班车倒计时",
+  "author": "liugu2023",
+  "homepage": "https://github.com/liugu2023/ysu-bus",
+  "categories": [
+    "campus"
+  ],
+  "repository": "liugu2023/ysu-bus",
+  "trust": "verified",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "minAppVersion": "0.15.0",
+      "hosts": [
+        "ehall.ysu.edu.cn"
+      ],
+      "inject": [
+        "storage",
+        "i18n",
+        "ui",
+        "slots",
+        "router",
+        "session",
+        "provider"
+      ],
+      "platforms": [
+        "web",
+        "android"
+      ],
+      "zipUrl": "https://orahako-cdn.uwen.me/plugins/ysu.bus/1.0.0.zip",
+      "sha256": "b590292739e9bc123a6283d71957b0183038f97975aea8333fcd2c173868b68e",
+      "size": 27736,
+      "publishedAt": "2026-12-09T12:58:02Z",
+      "changelog": "首个正式版：直连燕山大学办事大厅实时同步东西校区班车时刻表，支持站点切换、预计到站倒计时、20:30 后艺术与设计学院截断提示及首页总览卡片。",
+      "sourceRef": "ac3cb6785751338167dd5d5fc8fce4f39488e724"
+    }
+  ]
+}
