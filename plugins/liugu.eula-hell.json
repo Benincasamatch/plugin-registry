@@ -11,6 +11,28 @@
   "trust": "verified",
   "versions": [
     {
+      "version": "1.1.0",
+      "apiVersion": 1,
+      "minAppVersion": "0.15.0",
+      "inject": [
+        "slots",
+        "router",
+        "storage",
+        "i18n",
+        "ui"
+      ],
+      "platforms": [
+        "web",
+        "android"
+      ],
+      "zipUrl": "https://orahako-cdn.uwen.me/plugins/liugu.eula-hell/1.1.0.zip",
+      "sha256": "9ec6f4bae3a48c00712bb6b9a1a7156c367148fe3bb3955fad9406635a3e523d",
+      "size": 28783,
+      "publishedAt": "2026-12-09T15:50:07Z",
+      "changelog": "1.1.0：新增多风格随机拼接引擎（16 章 4 大风格池、6 套随机标题与 5 套荒诞版本号，每次打开动态洗牌重编号并保证 8,000+ 字），随堂抽考改为只从本次实际拼出的章节动态出题，并新增与 liugu.gravity-chaos 的联动标记。",
+      "sourceRef": "174ea0f31cf6a6a07de0b2755807abe777b799f3"
+    },
+    {
       "version": "1.0.0",
       "apiVersion": 1,
       "minAppVersion": "0.15.0",
