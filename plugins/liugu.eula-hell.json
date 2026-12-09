@@ -1,0 +1,36 @@
+{
+  "id": "liugu.eula-hell",
+  "name": "强制细读用户协议",
+  "summary": "进入应用强制细读 8000 字《酸橙盒不挂科免责协议》：滚太快强制打回重读，滑到底还得通过离谱随堂抽考才能点同意。",
+  "author": "liugu2023",
+  "homepage": "https://github.com/liugu2023/orahako-eula-hell",
+  "categories": [
+    "redshitone"
+  ],
+  "repository": "liugu2023/orahako-eula-hell",
+  "trust": "verified",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "minAppVersion": "0.15.0",
+      "inject": [
+        "slots",
+        "router",
+        "storage",
+        "i18n",
+        "ui"
+      ],
+      "platforms": [
+        "web",
+        "android"
+      ],
+      "zipUrl": "https://orahako-cdn.uwen.me/plugins/liugu.eula-hell/1.0.0.zip",
+      "sha256": "bfe78d682a51fc5866b19a5377f716fb43e2c9856fb240cfa99a370e2b5c2178",
+      "size": 24703,
+      "publishedAt": "2026-12-09T14:52:08Z",
+      "changelog": "首个正式版：进入应用强制细读 13 章 8,093 字《酸橙盒不挂科免责协议》，内置反超速滚屏回弹、最低细读倒计时、底部随机随堂抽考、多档触发与受苦战绩统计，以及 5 连点紧急逃生安全阀。",
+      "sourceRef": "0b2e52a4a6008cac4cd95db133fc60db5bf59d98"
+    }
+  ]
+}
