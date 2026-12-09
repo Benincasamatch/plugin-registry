@@ -1,0 +1,36 @@
+{
+  "id": "liugu.gravity-chaos",
+  "name": "物理重力散架",
+  "summary": "摇一摇手机或一键触发，当前页面的卡片、课表与成绩瞬间脱离排版受重力砸落堆叠；支持倾斜手机甩动卡片、手指拖拽抛投，点「扶我起来」一键弹性复原。",
+  "author": "liugu2023",
+  "homepage": "https://github.com/liugu2023/orahako-gravity-chaos",
+  "categories": [
+    "redshitone"
+  ],
+  "repository": "liugu2023/orahako-gravity-chaos",
+  "trust": "verified",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "minAppVersion": "0.15.0",
+      "inject": [
+        "slots",
+        "router",
+        "storage",
+        "i18n",
+        "ui"
+      ],
+      "platforms": [
+        "web",
+        "android"
+      ],
+      "zipUrl": "https://orahako-cdn.uwen.me/plugins/liugu.gravity-chaos/1.0.0.zip",
+      "sha256": "a49bf1644228036929c76831260500f59dbb9d011043b7a329f1a51fd607a854",
+      "size": 9001,
+      "publishedAt": "2026-12-09T15:07:49Z",
+      "changelog": "首个正式版：摇一摇手机或一键触发，让页面卡片受 2D 重力砸落碰撞堆叠；支持倾斜手机改变重力方向、手指拖拽抛投卡片、月球/地球/早八木星三档重力与三档弹力，点「扶我起来」一键弹性复原。",
+      "sourceRef": "cfd5af3ce3cee6fcb4e6c18c20ebecdc27e3e553"
+    }
+  ]
+}
