@@ -5,11 +5,42 @@
   "author": "Benincasamatch",
   "homepage": "https://github.com/Benincasamatch/orahako-yuzu-jukebox",
   "categories": [
-    "entertainment"
+    "toybox"
   ],
   "repository": "Benincasamatch/orahako-yuzu-jukebox",
   "trust": "verified",
   "versions": [
+    {
+      "version": "1.2.0",
+      "apiVersion": 1,
+      "minAppVersion": "0.15.0-canary.20",
+      "hosts": [
+        "jukebox.yuna.welain.com"
+      ],
+      "customHosts": true,
+      "inject": [
+        "ui",
+        "slots",
+        "settings",
+        "router",
+        "i18n",
+        "storage",
+        "http"
+      ],
+      "requires": {
+        "orahako.shell": "^1.0.0"
+      },
+      "platforms": [
+        "web",
+        "android"
+      ],
+      "zipUrl": "https://orahako-cdn.uwen.me/plugins/community.yuzu-jukebox/1.2.0.zip",
+      "sha256": "5d530c4ab2f895383c5bd3b0db72de3bf0d507fb5c27409edb1270c4eb387e36",
+      "size": 102559,
+      "publishedAt": "2026-12-10T06:17:11Z",
+      "changelog": "Yuzu Jukebox 1.2.0：增强 Android 原生播放同步、完播兜底恢复、EWMA 时钟同步与 ±2000ms 本地播放校准偏移，禁用锁屏全局 seek 并补充歌词防抖重试；全面重构移动端与桌面端播放器/首页/曲库/队列 UI，新增 2D 可拖拽磁吸悬浮球与多艺人点击跳转，并将插件分类调整为 toybox。",
+      "sourceRef": "b6b1a3c53908b75660136271f57b02cad29e8903"
+    },
     {
       "version": "1.1.2",
       "apiVersion": 1,
