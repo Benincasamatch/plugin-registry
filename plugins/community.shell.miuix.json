@@ -12,6 +12,33 @@
   "trust": "verified",
   "versions": [
     {
+      "version": "1.3.1",
+      "apiVersion": 1,
+      "minAppVersion": "0.15.0",
+      "inject": [
+        "ui",
+        "slots",
+        "router",
+        "navigation",
+        "i18n",
+        "storage"
+      ],
+      "platforms": [
+        "web",
+        "android"
+      ],
+      "formFactors": [
+        "desktop",
+        "mobile"
+      ],
+      "zipUrl": "https://orahako-cdn.uwen.me/plugins/community.shell.miuix/1.3.1.zip",
+      "sha256": "7d74b3ceb1fb8823d859595b86f6715a95a16835614f41638897f44bb3387995",
+      "size": 107635,
+      "publishedAt": "2026-12-10T06:16:51Z",
+      "changelog": "HyperOS (MIUIX) 1.3.1：新增桌面端侧栏样式切换（悬浮 / 贴边停靠）、基础圆角调节（10–24px）、背景氛围光晕开关与滑块样式切换（胶囊 / 线性）；优化视觉 Token、强调色渐变、浮层阴影、动效曲线与数字等宽排版，完善原生组件皮肤与外壳 Chrome 样式。",
+      "sourceRef": "acb52b8d86e70a4627920064ebd684df4d531a2d"
+    },
+    {
       "version": "1.1.0",
       "apiVersion": 1,
       "minAppVersion": "0.15.0",
