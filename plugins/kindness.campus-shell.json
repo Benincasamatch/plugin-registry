@@ -3,7 +3,7 @@
   "name": "今日校园界面",
   "summary": "五栏校园界面，接入酸橙盒课表、日程通知和现代文学好句。",
   "author": "kindness314",
-  "homepage": "https://github.com/kindness314/HYS_kindness/tree/release/campus-1.0.0/plugins/campus-shell",
+  "homepage": "https://github.com/kindness314/HYS_kindness/tree/main/plugins/campus-shell",
   "categories": [
     "shell"
   ],
@@ -11,6 +11,33 @@
   "sourcePath": "plugins/campus-shell",
   "trust": "verified",
   "versions": [
+    {
+      "version": "1.3.0",
+      "apiVersion": 1,
+      "minAppVersion": "0.15.0-canary.8",
+      "inject": [
+        "ui",
+        "slots",
+        "router",
+        "navigation",
+        "i18n",
+        "storage",
+        "assets",
+        "settings"
+      ],
+      "platforms": [
+        "*"
+      ],
+      "formFactors": [
+        "mobile"
+      ],
+      "zipUrl": "https://orahako-cdn.uwen.me/plugins/kindness.campus-shell/1.3.0.zip",
+      "sha256": "bb064c75b9140d2ce3ed48f7e8d3bb8b30a1de503b336be5c7ec3b397e84c4ec",
+      "size": 2392715,
+      "publishedAt": "2026-12-14T07:25:55Z",
+      "changelog": "升级至 @orahako/sdk 0.5.1，补全图标与界面细节还原、支持无硬编码自动适配校园扩展服务，修复过期横幅遮挡顶栏、300 处语录坏字、共享插槽引用计数及学生信息过期保护。",
+      "sourceRef": "7f46db358d52de2394c69cba2d0195cc1a81a34f"
+    },
     {
       "version": "1.0.0",
       "apiVersion": 1,

@@ -3,7 +3,7 @@
   "name": "今日校园sleep",
   "summary": "每次打开页面前，随机展示 10–90 秒的加载界面。",
   "author": "kindness314",
-  "homepage": "https://github.com/kindness314/HYS_kindness/tree/release/campus-1.0.0/plugins/campus-sleep",
+  "homepage": "https://github.com/kindness314/HYS_kindness/tree/main/plugins/campus-sleep",
   "categories": [
     "redshitone"
   ],
@@ -11,6 +11,25 @@
   "sourcePath": "plugins/campus-sleep",
   "trust": "verified",
   "versions": [
+    {
+      "version": "1.0.1",
+      "apiVersion": 1,
+      "minAppVersion": "0.15.0-canary.8",
+      "inject": [
+        "slots",
+        "router",
+        "navigation"
+      ],
+      "platforms": [
+        "*"
+      ],
+      "zipUrl": "https://orahako-cdn.uwen.me/plugins/kindness.campus-sleep/1.0.1.zip",
+      "sha256": "2ce7ed17de0db4c64f1b152f8c115c94448dd3077423f1d0f38f76e7418dbf46",
+      "size": 17685,
+      "publishedAt": "2026-12-14T07:25:56Z",
+      "changelog": "升级至 @orahako/sdk 0.5.1 并完善延迟计时器与返回跳过稳定性。",
+      "sourceRef": "7f46db358d52de2394c69cba2d0195cc1a81a34f"
+    },
     {
       "version": "1.0.0",
       "apiVersion": 1,
