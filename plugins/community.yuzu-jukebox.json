@@ -11,6 +11,36 @@
   "trust": "verified",
   "versions": [
     {
+      "version": "1.2.3",
+      "apiVersion": 1,
+      "minAppVersion": "0.15.0-canary.20",
+      "hosts": [
+        "jukebox.yuna.welain.com"
+      ],
+      "customHosts": true,
+      "inject": [
+        "ui",
+        "slots",
+        "settings",
+        "router",
+        "i18n",
+        "storage",
+        "http"
+      ],
+      "requires": {
+        "orahako.shell": "^1.0.0"
+      },
+      "platforms": [
+        "*"
+      ],
+      "zipUrl": "https://orahako-cdn.uwen.me/plugins/community.yuzu-jukebox/1.2.3.zip",
+      "sha256": "b38a39c03c11e6fb7374fb39660381b23f2108583104e835d4f6286c6f832cb6",
+      "size": 102671,
+      "publishedAt": "2026-12-14T02:08:38Z",
+      "changelog": "桌面播放器接入宿主 shell.dock 插槽：带 Dock 的 Shell 将播放器统一收进底部 Dock 并由宿主预留空间，移动端在点歌页外改用悬浮球。修复桌面端内容被 Dock 遮挡的问题，页面滚动区域现在在固定 Dock 上方结束。",
+      "sourceRef": "cb122163941b8128dd78c318bb739c810e447207"
+    },
+    {
       "version": "1.2.1",
       "apiVersion": 1,
       "minAppVersion": "0.15.0-canary.20",
