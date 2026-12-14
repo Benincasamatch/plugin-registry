@@ -13,6 +13,35 @@
   "trust": "verified",
   "versions": [
     {
+      "version": "1.0.1",
+      "apiVersion": 1,
+      "minAppVersion": "0.15.0",
+      "nativeCapabilities": [
+        "native.haptics@1"
+      ],
+      "hosts": [
+        "eat.march7th.codes"
+      ],
+      "customHosts": true,
+      "inject": [
+        "ui",
+        "i18n",
+        "storage",
+        "http",
+        "router",
+        "settings"
+      ],
+      "platforms": [
+        "*"
+      ],
+      "zipUrl": "https://orahako-cdn.uwen.me/plugins/codes.march7th.fork-cast/1.0.1.zip",
+      "sha256": "019d9f7a4ab8ecd09c6b9aab4c8986d51404ca0386d77b94e324cc6e56697b30",
+      "size": 63253,
+      "publishedAt": "2026-12-14T08:53:24Z",
+      "changelog": "1. 完整移植网站原版复古热敏出票机 UI（薄荷绿机壳、出票导槽、锯齿撕边餐券、二维码、分享海报保存与双雄转盘/盲盒弹窗）；2. 移除网页音效，全部改用宿主马达触觉振动接口（native.haptics@1）。",
+      "sourceRef": "3a9555a8b31b18dfe858e6894ce98e706789b9c3"
+    },
+    {
       "version": "1.0.0",
       "apiVersion": 1,
       "minAppVersion": "0.15.0",
