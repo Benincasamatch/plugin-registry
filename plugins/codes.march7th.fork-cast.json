@@ -1,0 +1,45 @@
+{
+  "id": "codes.march7th.fork-cast",
+  "name": "吃什么",
+  "summary": "零标签随性就餐决策机 · 大白话直出拍板、双雄转盘对决与盲盒神签",
+  "author": "HaoxiangXia",
+  "homepage": "https://github.com/HaoxiangXia/fork-cast",
+  "icon": "assets/icon.png",
+  "categories": [
+    "toybox"
+  ],
+  "repository": "HaoxiangXia/fork-cast",
+  "sourcePath": "orahako-plugin",
+  "trust": "verified",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "minAppVersion": "0.15.0",
+      "nativeCapabilities": [
+        "native.haptics@1"
+      ],
+      "hosts": [
+        "eat.march7th.codes"
+      ],
+      "customHosts": true,
+      "inject": [
+        "ui",
+        "i18n",
+        "storage",
+        "http",
+        "router",
+        "settings"
+      ],
+      "platforms": [
+        "*"
+      ],
+      "zipUrl": "https://orahako-cdn.uwen.me/plugins/codes.march7th.fork-cast/1.0.0.zip",
+      "sha256": "c82e62813d85bbb3c1a549e3bba5e1af567ef8bb031238a9db05decd7fa4c7c2",
+      "size": 52348,
+      "publishedAt": "2026-12-14T08:24:52Z",
+      "changelog": "首个正式版：接入 Orahako API v1 吃什么（Fork-Cast）插件，支持大白话就餐决策、双雄转盘对决、随缘盲盒与本地防腻历史管理。",
+      "sourceRef": "e4c3922a8b024b383fe525891f4838d45edb6d75"
+    }
+  ]
+}
