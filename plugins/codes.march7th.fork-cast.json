@@ -13,6 +13,35 @@
   "trust": "verified",
   "versions": [
     {
+      "version": "1.0.4",
+      "apiVersion": 1,
+      "minAppVersion": "0.15.0",
+      "nativeCapabilities": [
+        "native.haptics@1"
+      ],
+      "hosts": [
+        "eat.march7th.codes"
+      ],
+      "customHosts": true,
+      "inject": [
+        "ui",
+        "i18n",
+        "storage",
+        "http",
+        "router",
+        "settings"
+      ],
+      "platforms": [
+        "*"
+      ],
+      "zipUrl": "https://orahako-cdn.uwen.me/plugins/codes.march7th.fork-cast/1.0.4.zip",
+      "sha256": "cce1221b7a6952fa930dcb633d7227be7e35d57dd2a4d0e3d26d4488aa10fafa",
+      "size": 75438,
+      "publishedAt": "2026-12-15T04:17:22Z",
+      "changelog": "修复 fullscreen 全屏模式下决策出票后无法纵向滑动滚动的问题，并补齐宿主下拉刷新容器兼容。",
+      "sourceRef": "c8309bbff24b5958f1b7167f98bbe69d423b0d85"
+    },
+    {
       "version": "1.0.3",
       "apiVersion": 1,
       "minAppVersion": "0.15.0",
