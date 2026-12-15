@@ -13,6 +13,35 @@
   "trust": "verified",
   "versions": [
     {
+      "version": "1.0.3",
+      "apiVersion": 1,
+      "minAppVersion": "0.15.0",
+      "nativeCapabilities": [
+        "native.haptics@1"
+      ],
+      "hosts": [
+        "eat.march7th.codes"
+      ],
+      "customHosts": true,
+      "inject": [
+        "ui",
+        "i18n",
+        "storage",
+        "http",
+        "router",
+        "settings"
+      ],
+      "platforms": [
+        "*"
+      ],
+      "zipUrl": "https://orahako-cdn.uwen.me/plugins/codes.march7th.fork-cast/1.0.3.zip",
+      "sha256": "743f0a721dcb2344be92a4f9e5836010ada27be17b24814aa7efedb361623883",
+      "size": 75359,
+      "publishedAt": "2026-12-15T04:00:40Z",
+      "changelog": "1. 开启页面 fullscreen: true 与 compact 顶栏并移除外层卡片框，实现插件端边缘铺满显示；2. 修复移动端 360px/375px 横向溢出、底部三联键/网关/欢迎页小屏排版与 Toast 换行；3. 去掉分享弹窗深色边距遮挡，并将餐券底边锯齿改为与纸面纹理/渐变成一体的 CSS mask 裁剪。",
+      "sourceRef": "4b7f69d60fa19f5b570eb3f4a60a3edad211f943"
+    },
+    {
       "version": "1.0.2",
       "apiVersion": 1,
       "minAppVersion": "0.15.0",
