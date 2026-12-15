@@ -1,7 +1,7 @@
 {
   "id": "community.theme.yuna",
-  "name": "YUNA 四皮肤主题",
-  "summary": "102 编辑海报、明日方舟工程终端、红魔馆典雅档案与红魔馆 2.0 哥特礼堂；遵循 YUNA 移动端规范，均支持浅色、深色与跟随系统。",
+  "name": "YUNA 统一皮肤包",
+  "summary": "YUNA 统一皮肤包，整合 102、蓝灯、明日方舟、红魔馆、红魔馆 2.0 与月影绯纱（绯霜 / 苍蓝）共 7 套主题与自适应联动外壳，全面支持浅色、深色、跟随系统与移动端。",
   "author": "QS-Ling",
   "homepage": "https://github.com/QS-Ling/orahako-plugins/tree/main/plugins/theme-yuna",
   "categories": [
@@ -11,6 +11,32 @@
   "sourcePath": "plugins/theme-yuna",
   "trust": "verified",
   "versions": [
+    {
+      "version": "2.1.5",
+      "apiVersion": 1,
+      "inject": [
+        "ui",
+        "slots",
+        "router",
+        "navigation",
+        "i18n",
+        "storage",
+        "assets"
+      ],
+      "platforms": [
+        "*"
+      ],
+      "formFactors": [
+        "desktop",
+        "mobile"
+      ],
+      "zipUrl": "https://orahako-cdn.uwen.me/plugins/community.theme.yuna/2.1.5.zip",
+      "sha256": "9df34c4f9af81cb5ca4480a29d52356985bb3e1b7912520e7ed03f84db9c2bbf",
+      "size": 785903,
+      "publishedAt": "2026-12-15T09:27:56Z",
+      "changelog": "全面更新为 YUNA 统一皮肤包。",
+      "sourceRef": "1c119a06ff1d8060aeb01c18fec3f651e35ec75d"
+    },
     {
       "version": "1.2.2",
       "apiVersion": 1,
