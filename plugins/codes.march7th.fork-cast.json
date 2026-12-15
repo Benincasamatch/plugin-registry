@@ -1,6 +1,6 @@
 {
   "id": "codes.march7th.fork-cast",
-  "name": "吃什么",
+  "name": "吃了么",
   "summary": "零标签随性就餐决策机 · 大白话直出拍板、双雄转盘对决与盲盒神签",
   "author": "HaoxiangXia",
   "homepage": "https://github.com/HaoxiangXia/fork-cast",
@@ -12,6 +12,35 @@
   "sourcePath": "orahako-plugin",
   "trust": "verified",
   "versions": [
+    {
+      "version": "1.0.2",
+      "apiVersion": 1,
+      "minAppVersion": "0.15.0",
+      "nativeCapabilities": [
+        "native.haptics@1"
+      ],
+      "hosts": [
+        "eat.march7th.codes"
+      ],
+      "customHosts": true,
+      "inject": [
+        "ui",
+        "i18n",
+        "storage",
+        "http",
+        "router",
+        "settings"
+      ],
+      "platforms": [
+        "*"
+      ],
+      "zipUrl": "https://orahako-cdn.uwen.me/plugins/codes.march7th.fork-cast/1.0.2.zip",
+      "sha256": "12a994078c4b53d76e416bb258175cf4ca497adb103b44a57ae8947092512850",
+      "size": 74930,
+      "publishedAt": "2026-12-15T01:53:06Z",
+      "changelog": "1. 同步「吃了么 · 决策冰室点单机」新版拟物 UI、严格二选一决斗轮盘与 3D 翻页钟；2. 新增首次打开简介弹窗、10 款大学生默认推荐勾选及自定义候选池引导，并在页脚与设置保留重开入口；3. 防腻回溯窗口新增自定义 hour 输入，高级设置提供默认(eat.march7th.codes)/Jev/Gemini/D1/自定义 5 种网关预设。",
+      "sourceRef": "9918533c6d2611dcbd67e53b7ac30fa48e007f1b"
+    },
     {
       "version": "1.0.1",
       "apiVersion": 1,
