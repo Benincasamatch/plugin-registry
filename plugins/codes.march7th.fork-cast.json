@@ -13,6 +13,35 @@
   "trust": "verified",
   "versions": [
     {
+      "version": "1.0.5",
+      "apiVersion": 1,
+      "minAppVersion": "0.15.0",
+      "nativeCapabilities": [
+        "native.haptics@1"
+      ],
+      "hosts": [
+        "eat.march7th.codes"
+      ],
+      "customHosts": true,
+      "inject": [
+        "ui",
+        "i18n",
+        "storage",
+        "http",
+        "router",
+        "settings"
+      ],
+      "platforms": [
+        "*"
+      ],
+      "zipUrl": "https://orahako-cdn.uwen.me/plugins/codes.march7th.fork-cast/1.0.5.zip",
+      "sha256": "5a07c70f0767677f87a756471ee46b8fc112738cffe3307391388db198f180ca",
+      "size": 135195,
+      "publishedAt": "2026-12-15T07:12:10Z",
+      "changelog": "更新全新拟物风格点单机应用图标；修复移动端保存餐券海报失败（支持长按海报图保存、系统文件分享与延迟释放对象链接）；改用独立单层 SVG 锯齿修复部分手机内核餐券上下双排锯齿问题；移除设置页重复的简介按钮并将导出/导入按钮优化为移动端单行并排。",
+      "sourceRef": "dbdaadc88b66f0e0a837c9d8e500485f8e30057d"
+    },
+    {
       "version": "1.0.4",
       "apiVersion": 1,
       "minAppVersion": "0.15.0",
