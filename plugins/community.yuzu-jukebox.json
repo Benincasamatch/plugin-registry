@@ -11,6 +11,36 @@
   "trust": "verified",
   "versions": [
     {
+      "version": "1.3.0",
+      "apiVersion": 1,
+      "minAppVersion": "0.15.0-canary.20",
+      "hosts": [
+        "jukebox.yuna.welain.com"
+      ],
+      "customHosts": true,
+      "inject": [
+        "ui",
+        "slots",
+        "settings",
+        "router",
+        "i18n",
+        "storage",
+        "http"
+      ],
+      "requires": {
+        "orahako.shell": "^1.0.0"
+      },
+      "platforms": [
+        "*"
+      ],
+      "zipUrl": "https://orahako-cdn.uwen.me/plugins/community.yuzu-jukebox/1.3.0.zip",
+      "sha256": "7f45762c556379292686e2916e7e38c9d2a282e90d566f701bbf8f4b60a803e2",
+      "size": 112836,
+      "publishedAt": "2026-12-17T12:02:42Z",
+      "changelog": "配套服务端跨平台歌词自动识别与手动匹配功能：支持非原生音源歌词自动匹配状态与来源展示、房间 lyrics.changed 实时刷新及原生锁屏歌词同步、全屏实时偏移微调条、多音源候选搜索/预览/手动绑定、自定义 LRC 粘贴与本地 .lrc 导入、纯音乐标记，以及 media_admin 后台歌词映射管理页。",
+      "sourceRef": "028eaa1794a9c83f08b5f50098228e79f5e0dbbc"
+    },
+    {
       "version": "1.2.3",
       "apiVersion": 1,
       "minAppVersion": "0.15.0-canary.20",
